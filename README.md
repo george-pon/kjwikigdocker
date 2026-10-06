@@ -48,6 +48,8 @@ kubectl rollout status deploy/kjwikigdocker
 
 ### tags
 
+* build1010, monthly202610, stable, latest
+    - mod: bookmarklet for pictbbs: add _self option
 * build1009, monthly202609, stable, latest
     - mod: update package.json
 * build1008, monthly202609, stable, latest

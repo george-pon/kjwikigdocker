@@ -1,7 +1,7 @@
 apiVersion: v1
-appVersion: "0.0.1009"
+appVersion: "0.0.1010"
 description: "wiki on Tomcat 11.0 , data files stores into PVC"
 name: kjwikigdocker
-version: "0.0.1009"
+version: "0.0.1010"
 keywords:
 - wiki
