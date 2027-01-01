@@ -48,6 +48,8 @@ kubectl rollout status deploy/kjwikigdocker
 
 ### tags
 
+* build1012, monthly202701, stable, latest
+    - fix: when wiki backup , check bakup history file is patchable and patch failed , use full backup mode.
 * build1010, monthly202610, stable, latest
     - mod: bookmarklet for pictbbs: add _self option
 * build1009, monthly202609, stable, latest
